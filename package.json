@@ -1,0 +1,35 @@
+{
+  "name": "axion-palette",
+  "version": "1.0.0",
+  "description": "Generador de Paletas de Color Premium - Herramienta para Desarrolladores",
+  "type": "module",
+  "main": "index.html",
+  "scripts": {
+    "start": "python -m http.server 8000",
+    "serve": "npx http-server",
+    "dev": "npx live-server"
+  },
+  "keywords": [
+    "palette",
+    "color",
+    "generator",
+    "design",
+    "css",
+    "tailwind",
+    "figma",
+    "json"
+  ],
+  "author": "Axion Labs <dev@axionlabs.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/axion-labs/axion-palette.git"
+  },
+  "homepage": "https://github.com/axion-labs/axion-palette#readme",
+  "bugs": {
+    "url": "https://github.com/axion-labs/axion-palette/issues"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
